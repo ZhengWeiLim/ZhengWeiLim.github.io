@@ -1,4 +1,9 @@
 main:
+  - title: '[0] Learning Efficient Linguistic Protocols for Agent Communication'
+    authors: <strong>Zheng Wei Lim</strong>, Ivan Titov
+    conference: Preprint 2026
+    pdf: https://arxiv.org/pdf/2612.39676
+  
   - title: '[1] Language-Specific Latent Process Hinders Cross-Lingual Performance'
     authors: <strong>Zheng Wei Lim</strong>, Alham Fikri Aji, and Trevor Cohn
     conference: Preprint 2025
